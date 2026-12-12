@@ -23,6 +23,13 @@ The main objective is to explore real-world e-commerce data, identify important 
 
 The project covers data exploration, data quality checks, sales analysis, customer behaviour, payment preferences, delivery performance and seller performance.
 
+## 📂 Explore the Project
+
+- [SQL Analysis Files](sql/)
+- [Business Insights & Recommendations](documentation/business_insights.md)
+- [Project Screenshots](screenshots/)
+
+  
 ## 🎯 Project Objectives
 
 - Analyse overall e-commerce sales and revenue.
