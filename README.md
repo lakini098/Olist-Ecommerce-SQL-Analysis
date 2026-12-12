@@ -152,22 +152,22 @@ The dataset contains approximately 100,000 orders and multiple related tables co
 ## 📸 Project Screenshots
 
 ### 1. Database Tables
-![Database Tables](01_database_tables.png)
+![Database Tables](screenshots/01_database_tables.png)
 
 ### 2. Database Row Counts
-![Database Row Counts](02_table_row_counts.png)
+![Database Row Counts](screenshots/02_table_row_counts.png)
 
 ### 3. Data Quality Checks
-![Data Quality Checks](03_data_quality_checks.png)
+![Data Quality Checks](screenshots/03_data_quality_checks.png)
 
 ### 4. Product Category Revenue
-![Category Revenue](04_category_revenue.png)
+![Category Revenue](screenshots/04_category_revenue.png)
 
 ### 5. Delivery Performance
-![Delivery Performance](05_delivery_performance.png)
+![Delivery Performance](screenshots/05_delivery_performance.png)
 
 ### 6. Seller Performance
-![Seller Performance](06_seller_performance.png)
+![Seller Performance](screenshots/06_seller_performance.png)
 
 ## 📁 Repository Structure
 
